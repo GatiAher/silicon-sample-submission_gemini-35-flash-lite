@@ -226,7 +226,7 @@ The two authors agreed that this survey was targeting how a person would act alo
 
 - **K.1 Code & materials** — link/DOI, secrets removed, determinism/seeds documented (also record the link in `metadata.json` → `code_repository` / `code_doi`):
 
-Code Link:
+Code Link: https://github.com/GatiAher/silicon-sample-submission_gemini-35-flash-lite
 
 - **K.2 Raw output logs †** — complete unprocessed model responses archived, hashed, time-stamped (required for Tiers 1–2, public or escrowed; Tier 3 where intermediate generations exist; oversized logs may be a separate linked Zenodo upload):
 

@@ -22,8 +22,8 @@
   "models": [
     "gemini-3.5-flash-lite"
   ],
-  "code_repository": "https://github.com/your-team/your-repo",
-  "code_doi": null,
+  "code_repository": "https://github.com/GatiAher/silicon-sample-submission_gemini-35-flash-lite",
+  "code_doi": "https://github.com/GatiAher/silicon-sample-submission_gemini-35-flash-lite",
   "disclosure_class": "A",
   "escrow_doi": null,
   "zenodo_doi": null,
