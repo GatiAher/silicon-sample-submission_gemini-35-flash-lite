@@ -45,8 +45,7 @@ Full coverage acquired.
 ## A · Scope of LLM use
 
 - **A.1 Purpose** — every workflow stage where LLMs are used:
-
-1. Intital Research. We used ChatGPT (online website) used to summarize literature and rank interaction effects between moderators. We used this to eliminate moderators that had weak connection to climate change beliefs.
+  1. Intital Research. We used ChatGPT (online website) used to summarize literature and rank interaction effects between moderators. We used this to eliminate moderators that had weak connection to climate change beliefs.
 
 2. Initial Prompting. We used ChatGPT and Anthropic Sonnet-5 (online website) to check the face validity of two prompting approaches: the zero-shot, minimal prompting approach, and a more involved multi-stage prompt. We saw that our multi-stage prompts tended to introduce story-lines and settings that seemed inplausible to us and did not produce results that seemed that different from the zero-short, minimal prompting approach. We decided to go with the minimal prompting approach after doing this face validity check with three cells.
 
@@ -95,7 +94,7 @@ Full coverage acquired.
 - **C.1 Exact prompts** — verbatim text or link to deposited file; were they iteratively refined? pre-specified vs in response to outputs:
   {"custom_id": "W_R_e1_R1_neckties_trustp_G", "request": {"contents": [{"parts": [{"text": "Imagine a person who is:\n\n- white\n- Republican\n- Did not finish high school\n- 18 years or older\n\nSimulate how this person will answer questions after reading the following text.\n\n**Survey Text:**\nNeckties date back hundreds of years, coming into existence as the direct result of a war. In 1660, in celebration of its hard-fought victory over the Ottoman Empire, a regiment from Croatia (then part of the Habsburg Monarchy) visited Paris. The soldiers were presented as heroes to Louis XIV, a monarch well known for his tendency toward personal adornment. The officers of this regiment were wearing brightly colored handkerchiefs fashioned of silk around their necks. These neck cloths - which probably descended from the Roman fascalia worn by orators to warm the vocal chords - struck the fancy of the king, and he soon made them an insignia of royalty as he created a regiment of Royal Cravattes. Vanity reigns supreme. The word \"cravat,\" is derived from the word \"Croat.\"\n\nIt wasn't long before this new style crossed the channel to England. Soon, no gentleman would have considered himself well-dressed without sporting some sort of cloth around his neck-the more decorative, the better. At times, cravats were worn so high that a man could not move his head without turning his whole body. There were even reports of cravats worn so thick that they stopped sword thrusts. The various styles knew no bounds, as cravats of tasseled strings, plaid scarves, tufts and bows of ribbon, lace and embroidered linen all had their staunch adherents.\n\nHow can we account for the continued popularity of neckties? For years, fashion historians and sociologists predicted their demise - the one element of a man's attire with no obvious function. Perhaps they are merely part of an inherited tradition. As long as world leaders continue to wear ties, the youth of the world will follow suit and ties will remain a key component to any man's professional wardrobe. Moreover, the adaptability of neckties to various styles and occasions ensures their enduring relevance in the ever-evolving landscape of men's fashion.\n\n**Questions**\n\n[trust_post \u00b7 slider 0\u2013100] How much do you trust climate scientists?\n0 = not at all \u2026 100 = very strongly\n\nAnswer the question with a number."}]}], "system_instruction": {"parts": [{"text": "Read the text, then answer the questions.\nAnswer the question with a number in the range of 0\u2013100.\n\nExpected format:\n\n<user_query>\nImagine a person who is ...\n<demographic_information/>\n\n**Survey Text**\n<article/>\n\n**Questions**\n<question_list/>\n</user_query>\n\n<assistant_response>\ntrust_post. <number/>\n</assistant_response>"}]}, "generation_config": {"thinking_config": {"thinking_level": "low", "include_thoughts": true}, "max_output_tokens": 20000}}}
 
-silicon-sample-submission-gemini/raw_data_deposit/raw/BATCH_REQUESTS_sim_c-all_i-all_q-all_google_gemini-35-flash-lite.jsonl
+silicon-sample-submission-gemini/my_data/raw/BATCH_REQUESTS_sim_c-all_i-all_q-all_google_gemini-35-flash-lite.jsonl
 
 - **C.2 System-wide instructions**:
 
@@ -195,7 +194,7 @@ The two authors agreed that this survey was targeting how a person would act alo
   Code Link: https://github.com/GatiAher/silicon-sample-submission_gemini-35-flash-lite
 
 - **K.2 Raw output logs †** — complete unprocessed model responses archived, hashed, time-stamped (required for Tiers 1–2, public or escrowed; Tier 3 where intermediate generations exist; oversized logs may be a separate linked Zenodo upload):
-  silicon-sample-submission-gemini/raw_data_deposit/raw/BATCH_RESPONSE_sim_c-W_R_e4_i-all_q-all_google_gemini-35-flash-lite.jsonl
+  silicon-sample-submission-gemini/my_data/raw/BATCH_RESPONSE_sim_c-W_R_e4_i-all_q-all_google_gemini-35-flash-lite.jsonl
 
 - **K.3 Computational resources** — API-call counts, total tokens, cost, compute time:
   API-call counts: 11856
