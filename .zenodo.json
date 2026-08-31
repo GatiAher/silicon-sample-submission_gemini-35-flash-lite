@@ -1,0 +1,52 @@
+{
+  "upload_type": "software",
+  "title": "Silicon Sample Benchmark — Tier 2 (group-level reasoning) submission (team team_33)",
+  "version": "1.0-t2",
+  "language": "eng",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Aher, Gati",
+      "affiliation": "PhD student, Machine Learning Department, Carnegie Mellon University",
+      "orcid": "0009-0006-4989-8167"
+    },
+    {
+      "name": "Arriaga, Rosa I.",
+      "affiliation": "Associate Professor, School of Interactive Computing, Georgia Institute of Technology",
+      "orcid": "0000-0002-8642-7245"
+    }
+  ],
+  "description": "<p>Silicon samples are a cheap way to test possible hypotheses before running human subject studies. However, the depth of detail needed to prime a reliable silicon subject is still unknown. We submit a **minimal silicon subject**: The zero-shot prompt includes (1) political party, (2) race (limited to white vs. non-white), (3) education levels, (4) intervention text, and (5) a set of survey questions. We hope that this minimal prompt will show good performance on the cheapest, most accessible tier of off-the shelf models. Prior work has shown that Political party explains most of the difference on beliefs of climate change. Follow-up work has shown that African Americans, Hispanics/Latinos, Asian, Native Hawaiian/Pacific Islander Respondents show less political and ideological polarization on climate change compared to non-Hispanic White Respondents (Ballew et al, 2021; Chicago Council Survey, 2022). Prior recent large-scale surveys have also found that among Democrats, those with more education are more likely to say climate change is mostly due to human activity, while among Republicans there are no there are no education differences (Pew Research, 2026). We run a batch of prompts, one for each combination of party x binary race x education level. Runing this set of prompts through the batch API one time costs $2.52 using Google gemini-35-flash-lite, and $1.27 using OpenAI gpt-56-luna. However, OpenAI gpt-56-luna had a higher rate of skipping questions and several prompts had to be retried up to three times. We also attempted to use Anthropic's haiku-4-5 model, but saw high rates of refusal specifically in the control condition prompts (it refused to produce politically biased test). Thus we submit the minimal silicon sample with Google gemini-35-flash-lite as our main submission. We hope that, when compared with the human data, our minimal silicon subject prompts reveal where the smallest off-the-shelf lanugage models show promise, pitfalls, or need for augmentation.<\/p>",
+  "keywords": [
+    "Silicon Sample Benchmark",
+    "silicon sampling",
+    "large language models",
+    "computational social science",
+    "survey methodology",
+    "public opinion",
+    "climate communication",
+    "treatment effect prediction"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://janpfander.github.io/llm_predictions_megastudy/",
+      "relation": "isPartOf",
+      "scheme": "url",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://janpfander.github.io/llm_predictions_megastudy/amendment_preregistration.html",
+      "relation": "references",
+      "scheme": "url",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/GatiAher/silicon-sample-submission_gemini-35-flash-lite",
+      "relation": "isCompiledBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "Team team_33. Disclosure class A."
+}

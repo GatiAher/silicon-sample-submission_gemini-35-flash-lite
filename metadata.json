@@ -29,8 +29,12 @@
   "zenodo_doi": null,
   "prediction_files": [
     {
-      "file": "predictions/example_T1_primary_v1.csv",
-      "sha256": "0f24e117fcf6803743a12ab43f42bf8b0a7893fb9a706e5303cae3eadb79cc59"
+      "file": "predictions/team_33_T2_primary_v1_cells_main.csv",
+      "sha256": "45b409d3c6e86b8c22f9723777c24a4e54cad17ece3f3ab3bffe543768ff9fa2"
+    },
+    {
+      "file": "predictions/team_33_T2_primary_v1_cells_moderator.csv",
+      "sha256": "19021b1f010ab2079e11cf0715ab20eb7698a4151dceddf1331f271ef4e1a160"
     }
   ],
   "coverage": {
