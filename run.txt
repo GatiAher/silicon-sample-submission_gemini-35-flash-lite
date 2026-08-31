@@ -1,0 +1,186 @@
+##############################################################################
+# Silicon Sample Benchmark -- simulation pipeline
+#
+# One stage. One call per demographic cell x replicate x condition x question
+# set, each call self-contained (see PIPELINE.md).
+#
+# Row counts follow from four numbers:
+#   C = 48  demographic cells (2 races x 4 parties x 6 education levels)
+#   R       replicates per cell (--replicates, default 1)
+#   V = 19  conditions (16 interventions + 3 control fillers)
+#   Q = 13  question sets (the 44 scored items, grouped by construct)
+#
+#   rows = C * R * V * Q  =  11,856 at R=1
+#                            23,712 at R=2
+#
+# The provider cap is 20,000 rows per batch, so R=1 over the whole grid fits in
+# a single batch and anything above it does not. There is no automatic
+# chunking: use --intervention-ids to run a subset, as in step 4 below.
+#
+# This file stops at data/interim/answers.csv. Turning that into
+# predictions/*.csv is a separate step.
+##############################################################################
+
+
+# ---------------------------------------------------------------------------
+# 0. Environment
+# ---------------------------------------------------------------------------
+
+make requirements
+conda activate silicon-sample-submission
+
+# API keys, read from .env by config.py. Only the client you use is needed.
+cat > .env <<'EOF'
+ANTHROPIC_API_KEY=sk-ant-...
+OPENAI_API_KEY=sk-...
+GOOGLE_API_KEY=...
+EOF
+
+
+# ---------------------------------------------------------------------------
+# 1. Demographic grid -> data/starter/demographic_cells.csv (48 rows)
+# ---------------------------------------------------------------------------
+
+jupyter nbconvert --to notebook --execute --inplace notebooks/create_starter.ipynb
+
+
+# ---------------------------------------------------------------------------
+# 2. Read the prompts before spending anything
+#
+# --prompts-only builds data/interim/prompts.csv and stops: no batch files, no
+# API key needed. Every row carries its demographic variables, the condition,
+# the question set, and the exact system and user prompt that would be sent.
+# ---------------------------------------------------------------------------
+
+python -m silicon_sample_submission.run_batch_pipeline --list-interventions
+
+python -m silicon_sample_submission.run_batch_pipeline --prompts-only
+
+# Or one cell and one question set, to read a single prompt end to end:
+python -m silicon_sample_submission.run_batch_pipeline --prompts-only \
+    --cells W_R_e2 --intervention-ids gibbon --question-sets trustmd
+
+# --dry-run goes one step further: it validates the rows and writes the batch
+# request file, still without submitting.
+python -m silicon_sample_submission.run_batch_pipeline --dry-run \
+    --cells W_R_e4,N_D_e2 --intervention-ids planarian
+
+
+# ---------------------------------------------------------------------------
+# 2b. PILOT: one demographic cell, all 19 conditions, all 13 question sets
+#
+#   1 * 1 * 19 * 13 = 247 calls.
+#
+# Run this FIRST. Then read data/raw/info_BATCH_RESPONSE_*.json for the
+# measured cost and multiply by 48 cells to price the full grid.
+# ---------------------------------------------------------------------------
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client anthropic --model claude-sonnet-5 --cells W_R_e4
+
+
+# ---------------------------------------------------------------------------
+# 3. Full grid, one replicate -- 11,856 rows, under the 20,000-row cap
+# ---------------------------------------------------------------------------
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client anthropic --model claude-sonnet-5
+
+
+# ---------------------------------------------------------------------------
+# 4. More than one replicate per cell -- split by intervention
+#
+# Replicates are how within-cell variance is sampled: each one is an
+# independent call for the same demographic cell. R=4 over the whole grid is
+# 47,424 rows, so run one intervention at a time (4 * 48 * 13 = 2,496 rows
+# each). Running one intervention end-to-end also makes a failed intervention
+# cheap to re-run: completed ones are skipped on the next pass, because their
+# response files already exist.
+# ---------------------------------------------------------------------------
+
+for IV in planarian cockroach fish haddock jaguar parrotfish chicken wildfowl \
+          partridge dog gibbon llama prawn orangutan aardvark hummingbird \
+          neckties baseball dances; do
+  python -m silicon_sample_submission.run_batch_pipeline \
+      --client anthropic --model claude-sonnet-5 \
+      --replicates 4 --intervention-ids "$IV"
+done
+
+# A few interventions per batch also works, and is fewer round trips:
+#   --intervention-ids planarian,cockroach,fish,haddock
+
+
+# ---------------------------------------------------------------------------
+# 5. Re-running part of a selection
+#
+# Everything is keyed on the row key, and both interim tables upsert, so a
+# re-run of any subset overwrites exactly those rows and leaves the rest alone.
+# To actually re-submit rather than reuse a completed batch, delete that
+# batch's response file first:
+#
+#   rm data/raw/BATCH_RESPONSE_sim_c-all_i-planarian_q-all_anthropic_*.jsonl
+#
+# Question sets can be re-run on their own, e.g. if one construct parsed badly:
+python -m silicon_sample_submission.run_batch_pipeline \
+    --question-sets trustmd,concern --intervention-ids planarian
+
+
+# ---------------------------------------------------------------------------
+# 6. Re-asking the calls that came back blank
+#
+# Split every short reply into the two things a blank can mean. Per model:
+#   data/interim/prompts_retry_<client>_<model>.csv     the model engaged and
+#                                                       an answer still did not
+#                                                       land -- worth re-asking
+#   data/interim/prompts_refused_<client>_<model>.csv   the model declined, or
+#                                                       the provider blocked it
+# ---------------------------------------------------------------------------
+
+python -m silicon_sample_submission.triage_replies
+
+# Re-ask only the skipped ones. Both files carry the prompt that was sent, so
+# this re-sends what the run sent. --dry-run writes the batch file and stops,
+# which is how to price the pass before paying for it.
+python -m silicon_sample_submission.run_retry_batch --client anthropic --dry-run
+python -m silicon_sample_submission.run_retry_batch --client anthropic
+
+# The retry's reply replaces the whole question set it re-asked, not just the
+# item that was blank: one respondent's answers to one set come from one call.
+# So triage again afterwards -- a second reply can miss an item the first had.
+
+
+# ---------------------------------------------------------------------------
+# 7. Where things land  (data/ and reports/ are gitignored)
+# ---------------------------------------------------------------------------
+
+#   data/starter/demographic_cells.csv        the 48-cell grid
+#
+#   data/raw/BATCH_REQUESTS_*.jsonl           what was sent
+#   data/raw/BATCH_RESPONSE_*.jsonl           what came back
+#   data/raw/info_BATCH_RESPONSE_*.json       per-batch cost roll-up
+#   data/raw/BATCH_REQUEST_RETRY_*.jsonl      the same, for a retry pass
+#   data/raw/BATCH_RESPONSE_RETRY_*.jsonl
+#
+#   data/interim/prompts.csv                  every built row, prompts included
+#   data/interim/answers.csv                  cell x replicate x condition x
+#                                             item -> value
+#   data/interim/prompts_retry_*.csv          calls worth asking again
+#   data/interim/prompts_refused_*.csv        calls the model declined
+#
+#   reports/logs/batch_registry.jsonl         every submit/complete event
+#
+# Batch file names carry the subset that produced them, so runs never collide:
+#   ..._sim_c-all_i-all_q-all_...             everything
+#   ..._sim_c-all_i-planarian_q-all_...       all cells, one intervention
+#   ..._sim_c-W_R_e4_i-2-27df49_q-trustmd_... one cell, two interventions,
+#                                             one question set
+#
+# The hashed form (2-27df49) appears only for multi-item subsets; the full list
+# is recorded alongside it in reports/logs/batch_registry.jsonl.
+
+
+# ---------------------------------------------------------------------------
+# 8. Offline checks (no API calls)
+# ---------------------------------------------------------------------------
+
+pytest tests/test_pipeline.py -q

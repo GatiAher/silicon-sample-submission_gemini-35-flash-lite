@@ -1,0 +1,222 @@
+condition,outcome,mean
+control,behavior_mean,38.53
+control,belief_post,73.646
+control,concern_mean,61.359
+control,distrust_post,40.764
+control,donation_ams,2.722
+control,funding_perceptions,60.486
+control,inst_trust_mean,63.126
+control,newsletter_signup,0.0
+control,policy_general,66.479
+control,policy_role_mean,72.491
+control,policy_specific_mean,67.819
+control,trust_multidimensional,72.459
+control,trust_post,63.785
+Extreme weather predictions,behavior_mean,43.108
+Extreme weather predictions,belief_post,71.833
+Extreme weather predictions,concern_mean,64.229
+Extreme weather predictions,distrust_post,27.5
+Extreme weather predictions,donation_ams,4.708
+Extreme weather predictions,funding_perceptions,62.396
+Extreme weather predictions,inst_trust_mean,70.442
+Extreme weather predictions,newsletter_signup,0.125
+Extreme weather predictions,policy_general,69.271
+Extreme weather predictions,policy_role_mean,70.573
+Extreme weather predictions,policy_specific_mean,69.548
+Extreme weather predictions,trust_multidimensional,78.542
+Extreme weather predictions,trust_post,72.5
+Portrait Prof. Cherry,behavior_mean,45.833
+Portrait Prof. Cherry,belief_post,76.833
+Portrait Prof. Cherry,concern_mean,66.271
+Portrait Prof. Cherry,distrust_post,29.271
+Portrait Prof. Cherry,donation_ams,5.083
+Portrait Prof. Cherry,funding_perceptions,62.604
+Portrait Prof. Cherry,inst_trust_mean,68.271
+Portrait Prof. Cherry,newsletter_signup,0.062
+Portrait Prof. Cherry,policy_general,67.604
+Portrait Prof. Cherry,policy_role_mean,73.776
+Portrait Prof. Cherry,policy_specific_mean,69.116
+Portrait Prof. Cherry,trust_multidimensional,75.535
+Portrait Prof. Cherry,trust_post,71.25
+Interview Prof. Maraun,behavior_mean,46.58
+Interview Prof. Maraun,belief_post,79.104
+Interview Prof. Maraun,concern_mean,68.0
+Interview Prof. Maraun,distrust_post,26.771
+Interview Prof. Maraun,donation_ams,4.583
+Interview Prof. Maraun,funding_perceptions,58.438
+Interview Prof. Maraun,inst_trust_mean,69.533
+Interview Prof. Maraun,newsletter_signup,0.104
+Interview Prof. Maraun,policy_general,68.396
+Interview Prof. Maraun,policy_role_mean,67.214
+Interview Prof. Maraun,policy_specific_mean,70.333
+Interview Prof. Maraun,trust_multidimensional,77.943
+Interview Prof. Maraun,trust_post,73.604
+Peer-review,behavior_mean,43.021
+Peer-review,belief_post,76.062
+Peer-review,concern_mean,66.889
+Peer-review,distrust_post,30.312
+Peer-review,donation_ams,4.625
+Peer-review,funding_perceptions,60.104
+Peer-review,inst_trust_mean,67.467
+Peer-review,newsletter_signup,0.0
+Peer-review,policy_general,68.646
+Peer-review,policy_role_mean,67.839
+Peer-review,policy_specific_mean,70.491
+Peer-review,trust_multidimensional,74.776
+Peer-review,trust_post,70.583
+Consensus,behavior_mean,45.972
+Consensus,belief_post,81.833
+Consensus,concern_mean,65.528
+Consensus,distrust_post,32.812
+Consensus,donation_ams,3.667
+Consensus,funding_perceptions,57.604
+Consensus,inst_trust_mean,67.233
+Consensus,newsletter_signup,0.104
+Consensus,policy_general,69.896
+Consensus,policy_role_mean,70.38
+Consensus,policy_specific_mean,69.452
+Consensus,trust_multidimensional,73.128
+Consensus,trust_post,70.104
+Funding,behavior_mean,42.535
+Funding,belief_post,72.146
+Funding,concern_mean,64.097
+Funding,distrust_post,36.146
+Funding,donation_ams,3.604
+Funding,funding_perceptions,54.375
+Funding,inst_trust_mean,65.996
+Funding,newsletter_signup,0.25
+Funding,policy_general,65.833
+Funding,policy_role_mean,67.312
+Funding,policy_specific_mean,67.81
+Funding,trust_multidimensional,71.245
+Funding,trust_post,64.646
+High public trust,behavior_mean,43.472
+High public trust,belief_post,73.646
+High public trust,concern_mean,62.771
+High public trust,distrust_post,34.062
+High public trust,donation_ams,3.625
+High public trust,funding_perceptions,57.292
+High public trust,inst_trust_mean,65.062
+High public trust,newsletter_signup,0.104
+High public trust,policy_general,68.292
+High public trust,policy_role_mean,70.474
+High public trust,policy_specific_mean,68.807
+High public trust,trust_multidimensional,69.144
+High public trust,trust_post,66.917
+Oil industry misinformation,behavior_mean,47.24
+Oil industry misinformation,belief_post,78.167
+Oil industry misinformation,concern_mean,68.035
+Oil industry misinformation,distrust_post,25.146
+Oil industry misinformation,donation_ams,3.812
+Oil industry misinformation,funding_perceptions,63.438
+Oil industry misinformation,inst_trust_mean,68.046
+Oil industry misinformation,newsletter_signup,0.146
+Oil industry misinformation,policy_general,71.062
+Oil industry misinformation,policy_role_mean,72.214
+Oil industry misinformation,policy_specific_mean,71.086
+Oil industry misinformation,trust_multidimensional,72.161
+Oil industry misinformation,trust_post,72.083
+Scientist community helpers,behavior_mean,49.028
+Scientist community helpers,belief_post,75.042
+Scientist community helpers,concern_mean,69.84
+Scientist community helpers,distrust_post,25.5
+Scientist community helpers,donation_ams,4.75
+Scientist community helpers,funding_perceptions,60.521
+Scientist community helpers,inst_trust_mean,71.85
+Scientist community helpers,newsletter_signup,0.188
+Scientist community helpers,policy_general,69.375
+Scientist community helpers,policy_role_mean,73.385
+Scientist community helpers,policy_specific_mean,70.366
+Scientist community helpers,trust_multidimensional,79.965
+Scientist community helpers,trust_post,73.333
+Social justice,behavior_mean,46.684
+Social justice,belief_post,78.292
+Social justice,concern_mean,67.042
+Social justice,distrust_post,30.312
+Social justice,donation_ams,4.0
+Social justice,funding_perceptions,61.979
+Social justice,inst_trust_mean,66.579
+Social justice,newsletter_signup,0.125
+Social justice,policy_general,71.458
+Social justice,policy_role_mean,72.781
+Social justice,policy_specific_mean,72.42
+Social justice,trust_multidimensional,72.962
+Social justice,trust_post,70.417
+Corporate reliance,behavior_mean,46.493
+Corporate reliance,belief_post,76.333
+Corporate reliance,concern_mean,66.938
+Corporate reliance,distrust_post,27.0
+Corporate reliance,donation_ams,4.438
+Corporate reliance,funding_perceptions,59.688
+Corporate reliance,inst_trust_mean,68.796
+Corporate reliance,newsletter_signup,0.125
+Corporate reliance,policy_general,69.479
+Corporate reliance,policy_role_mean,69.219
+Corporate reliance,policy_specific_mean,69.741
+Corporate reliance,trust_multidimensional,73.255
+Corporate reliance,trust_post,73.458
+Former skeptics,behavior_mean,42.917
+Former skeptics,belief_post,77.396
+Former skeptics,concern_mean,69.111
+Former skeptics,distrust_post,26.562
+Former skeptics,donation_ams,4.292
+Former skeptics,funding_perceptions,57.396
+Former skeptics,inst_trust_mean,68.729
+Former skeptics,newsletter_signup,0.083
+Former skeptics,policy_general,70.104
+Former skeptics,policy_role_mean,71.224
+Former skeptics,policy_specific_mean,68.274
+Former skeptics,trust_multidimensional,74.288
+Former skeptics,trust_post,72.875
+Measurement & modeling (1),behavior_mean,46.91
+Measurement & modeling (1),belief_post,76.375
+Measurement & modeling (1),concern_mean,66.722
+Measurement & modeling (1),distrust_post,30.625
+Measurement & modeling (1),donation_ams,4.354
+Measurement & modeling (1),funding_perceptions,60.0
+Measurement & modeling (1),inst_trust_mean,70.433
+Measurement & modeling (1),newsletter_signup,0.104
+Measurement & modeling (1),policy_general,69.792
+Measurement & modeling (1),policy_role_mean,71.979
+Measurement & modeling (1),policy_specific_mean,71.22
+Measurement & modeling (1),trust_multidimensional,75.191
+Measurement & modeling (1),trust_post,72.5
+Measurement & modeling (2),behavior_mean,44.566
+Measurement & modeling (2),belief_post,75.562
+Measurement & modeling (2),concern_mean,66.618
+Measurement & modeling (2),distrust_post,28.167
+Measurement & modeling (2),donation_ams,4.75
+Measurement & modeling (2),funding_perceptions,60.729
+Measurement & modeling (2),inst_trust_mean,69.4
+Measurement & modeling (2),newsletter_signup,0.021
+Measurement & modeling (2),policy_general,68.292
+Measurement & modeling (2),policy_role_mean,69.948
+Measurement & modeling (2),policy_specific_mean,70.185
+Measurement & modeling (2),trust_multidimensional,75.738
+Measurement & modeling (2),trust_post,72.083
+Model accuracy,behavior_mean,45.868
+Model accuracy,belief_post,79.333
+Model accuracy,concern_mean,69.451
+Model accuracy,distrust_post,29.896
+Model accuracy,donation_ams,3.958
+Model accuracy,funding_perceptions,59.583
+Model accuracy,inst_trust_mean,70.079
+Model accuracy,newsletter_signup,0.021
+Model accuracy,policy_general,71.604
+Model accuracy,policy_role_mean,71.276
+Model accuracy,policy_specific_mean,72.193
+Model accuracy,trust_multidimensional,73.632
+Model accuracy,trust_post,68.542
+Interview Prof. Sebille,behavior_mean,47.465
+Interview Prof. Sebille,belief_post,78.208
+Interview Prof. Sebille,concern_mean,67.819
+Interview Prof. Sebille,distrust_post,29.271
+Interview Prof. Sebille,donation_ams,4.854
+Interview Prof. Sebille,funding_perceptions,59.375
+Interview Prof. Sebille,inst_trust_mean,68.317
+Interview Prof. Sebille,newsletter_signup,0.083
+Interview Prof. Sebille,policy_general,69.479
+Interview Prof. Sebille,policy_role_mean,72.214
+Interview Prof. Sebille,policy_specific_mean,70.798
+Interview Prof. Sebille,trust_multidimensional,76.569
+Interview Prof. Sebille,trust_post,68.229

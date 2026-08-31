@@ -1,0 +1,49 @@
+cell_id,race_code,race,party_code,party,education_code,education,education_description
+W_R_e1,W,white,1,Republican,1,Less than high school,Did not finish high school
+W_R_e2,W,white,1,Republican,2,High school diploma / GED,Finished high school and started working
+W_R_e3,W,white,1,Republican,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+W_R_e4,W,white,1,Republican,4,Bachelor's degree,Has a four-year college degree
+W_R_e5,W,white,1,Republican,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+W_R_e6,W,white,1,Republican,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+W_D_e1,W,white,2,Democrat,1,Less than high school,Did not finish high school
+W_D_e2,W,white,2,Democrat,2,High school diploma / GED,Finished high school and started working
+W_D_e3,W,white,2,Democrat,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+W_D_e4,W,white,2,Democrat,4,Bachelor's degree,Has a four-year college degree
+W_D_e5,W,white,2,Democrat,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+W_D_e6,W,white,2,Democrat,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+W_I_e1,W,white,3,Independent,1,Less than high school,Did not finish high school
+W_I_e2,W,white,3,Independent,2,High school diploma / GED,Finished high school and started working
+W_I_e3,W,white,3,Independent,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+W_I_e4,W,white,3,Independent,4,Bachelor's degree,Has a four-year college degree
+W_I_e5,W,white,3,Independent,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+W_I_e6,W,white,3,Independent,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+W_O_e1,W,white,4,Other,1,Less than high school,Did not finish high school
+W_O_e2,W,white,4,Other,2,High school diploma / GED,Finished high school and started working
+W_O_e3,W,white,4,Other,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+W_O_e4,W,white,4,Other,4,Bachelor's degree,Has a four-year college degree
+W_O_e5,W,white,4,Other,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+W_O_e6,W,white,4,Other,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+N_R_e1,N,non-white,1,Republican,1,Less than high school,Did not finish high school
+N_R_e2,N,non-white,1,Republican,2,High school diploma / GED,Finished high school and started working
+N_R_e3,N,non-white,1,Republican,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+N_R_e4,N,non-white,1,Republican,4,Bachelor's degree,Has a four-year college degree
+N_R_e5,N,non-white,1,Republican,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+N_R_e6,N,non-white,1,Republican,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+N_D_e1,N,non-white,2,Democrat,1,Less than high school,Did not finish high school
+N_D_e2,N,non-white,2,Democrat,2,High school diploma / GED,Finished high school and started working
+N_D_e3,N,non-white,2,Democrat,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+N_D_e4,N,non-white,2,Democrat,4,Bachelor's degree,Has a four-year college degree
+N_D_e5,N,non-white,2,Democrat,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+N_D_e6,N,non-white,2,Democrat,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+N_I_e1,N,non-white,3,Independent,1,Less than high school,Did not finish high school
+N_I_e2,N,non-white,3,Independent,2,High school diploma / GED,Finished high school and started working
+N_I_e3,N,non-white,3,Independent,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+N_I_e4,N,non-white,3,Independent,4,Bachelor's degree,Has a four-year college degree
+N_I_e5,N,non-white,3,Independent,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+N_I_e6,N,non-white,3,Independent,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research
+N_O_e1,N,non-white,4,Other,1,Less than high school,Did not finish high school
+N_O_e2,N,non-white,4,Other,2,High school diploma / GED,Finished high school and started working
+N_O_e3,N,non-white,4,Other,3,Some college or Associate's degree,Took some college classes or earned a two-year degree
+N_O_e4,N,non-white,4,Other,4,Bachelor's degree,Has a four-year college degree
+N_O_e5,N,non-white,4,Other,5,Master's degree / Professional degree,Has an advanced degree in a profession or a field of study
+N_O_e6,N,non-white,4,Other,6,Doctorate degree / Ph.D.,Has a doctorate and works in or around research

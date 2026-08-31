@@ -1,0 +1,27 @@
+name: silicon-sample-submission
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - typer
+  - loguru
+  - tqdm
+  - ipython
+  - jupyterlab
+  - matplotlib
+  - notebook
+  - numpy
+  - pandas
+  - scikit-learn
+  - black
+  - flake8
+  - isort
+  - pytest
+  - openai
+  - seaborn
+  - pip:
+      - python-dotenv
+      - anthropic
+      - google-genai
+      - -e .

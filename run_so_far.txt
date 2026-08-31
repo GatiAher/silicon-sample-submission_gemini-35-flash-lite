@@ -1,0 +1,43 @@
+# RUN SO FAR
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client openai --model gpt-5.6-luna --cells W_R_e4
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client openai --model gpt-5.6-luna
+
+###############################################
+# OPENAI LUNA 
+#       IN TOK_TOTAL:       182502
+#       OUT TOK_TOTAL:      15874
+#       TOTAL COST:         $0.027775
+#       TOTAL COST x48:     $1.333181
+###############################################
+
+python -m silicon_sample_submission.run_batch_pipeline \
+     --client anthropic --model claude-haiku-4-5-20251001 --cells W_R_e4
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client anthropic --model claude-haiku-4-5-20251001
+
+###############################################
+# ANTHROPIC HAIKU 
+#       IN TOK_TOTAL:       203518
+#       OUT TOK_TOTAL:      50949
+#       TOTAL COST:         $0.229131
+#       TOTAL COST x48:     $10.998312
+###############################################
+
+python -m silicon_sample_submission.run_batch_pipeline \
+     --client google --model gemini-3.5-flash-lite --cells W_R_e4
+
+python -m silicon_sample_submission.run_batch_pipeline \
+    --client google --model gemini-3.5-flash-lite
+
+###############################################
+# GOOGLE 3.5-FLASH-LITE 
+#       IN TOK_TOTAL:       196529
+#       OUT TOK_TOTAL:      24151
+#       TOTAL COST:         $0.059668
+#       TOTAL COST x48:     $2.864069
+################################################

@@ -1,0 +1,8 @@
+[flake8]
+max-line-length = 99
+# black owns line length and formatting. E501/E203/W503 are the standard
+# black-compatibility ignores: black already wraps everything it can, and what
+# is left over is long string literals (prompt text, survey wording) that must
+# not be reflowed.
+extend-ignore = E203, E501, W503
+exclude = .git,__pycache__,data,reports,.venv
